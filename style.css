@@ -1,0 +1,65 @@
+:root {
+    --morandi-blue: #8e9a9d;
+    --morandi-blue-dark: #5c686b;
+    --morandi-light: #f4f6f7;
+    --morandi-body-text: #333333;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Helvetica Neue', Arial, 'Noto Sans TC', sans-serif;
+    color: var(--morandi-body-text);
+}
+
+section { scroll-margin-top: 60px; }
+
+/* 首頁大圖區 */
+.hero-section {
+    background: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1600&auto=format&fit=crop') no-repeat center center;
+    background-size: cover;
+    height: 85vh;
+    position: relative;
+}
+.hero-overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.55); z-index: 1;
+}
+.hero-content { position: relative; z-index: 2; letter-spacing: 1px; }
+
+/* 按鈕美化 */
+.btn-morandi-hero {
+    background-color: var(--morandi-blue); color: white;
+    transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.btn-morandi-hero:hover { background-color: var(--morandi-blue-dark); color: white; transform: translateY(-2px); }
+
+.btn-morandi { background-color: var(--morandi-blue-dark); color: white; transition: 0.3s; }
+.btn-morandi:hover { background-color: #4a5558; color: white; }
+
+/* 設計師卡片 */
+.designer-card { border: none; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: 0.3s ease; }
+.designer-card:hover { transform: translateY(-10px); box-shadow: 0 12px 25px rgba(0,0,0,0.1); }
+.card-img-top { height: 280px; object-fit: cover; }
+.btn-outline-morandi { color: var(--morandi-blue-dark); border: 1px solid var(--morandi-blue-dark); }
+.btn-outline-morandi:hover { background-color: var(--morandi-blue-dark); color: white; }
+
+/* 價目表 */
+.pricing-section { background-color: #f8f9fa; }
+.custom-table { background-color: white; box-shadow: 0 4px 20px rgba(0,0,0,0.03); border-radius: 8px; overflow: hidden; }
+.custom-table thead tr { background-color: var(--morandi-blue); color: white; }
+.custom-table th, .custom-table td { padding: 1.2rem; }
+
+/* 表單 */
+.booking-card { background-color: white; border-radius: 12px; }
+.form-control:focus, .form-select:focus {
+    border-color: var(--morandi-blue);
+    box-shadow: 0 0 0 0.25rem rgba(142, 154, 157, 0.25);
+}
+
+/* 獨立測驗頁專屬 */
+.quiz-opt-btn {
+    padding: 12px; border: 1px solid #ddd; background-color: #f8f9fa;
+    border-radius: 6px; transition: 0.2s; font-size: 1.1rem;
+}
+.quiz-opt-btn:hover { background-color: var(--morandi-blue); color: white; border-color: var(--morandi-blue); }

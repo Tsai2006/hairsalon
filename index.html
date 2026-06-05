@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Logo - 首頁</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase" href="#">Salon Logo</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item ms-lg-2"><a class="btn btn-outline-light btn-sm" href="#hero">首頁大圖</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-outline-light btn-sm" href="#designers">設計師團隊</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-outline-light btn-sm" href="#pricing">服務價目</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-outline-light btn-sm" href="#booking">線上預約</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-outline-light btn-sm" href="quiz.html" target="_blank"> 風格測驗</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-outline-light btn-sm" href="my_booking.php"> 查詢/取消預約</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section d-flex align-items-center justify-content-center text-center text-white">
+        <div class="hero-overlay"></div> <div class="container hero-content">
+            <h1 class="display-3 fw-bold mb-3">打造專屬您的時尚風格</h1>
+            <p class="lead mb-4 fs-4">現代感、高質感的精緻美髮體驗，從這一刻開始。</p>
+            <a href="#booking" class="btn btn-morandi-hero btn-lg px-4 py-3 fw-bold mx-2">立即線上預約</a>
+            <a href="quiz.html" target="_blank" class="btn btn-outline-light btn-lg px-4 py-3 fw-bold mx-2">不知道剪什麼？測驗看看</a>
+        </div>
+    </header>
+
+    <section id="designers" class="container py-5">
+        <h2 class="text-center mb-5 fw-bold">專業設計師團隊</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 designer-card">
+                    <img src="images/stuart.jpg" class="card-img-top" alt="設計師 Stuart">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Stuart</h5>
+                        <p class="card-text text-muted">擅長：韓系剪髮、日系燙髮</p>
+                        <a href="https://instagram.com" target="_blank" class="btn btn-outline-morandi w-100">查看作品集</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 designer-card">
+                    <img src="images/bob.jpg" class="card-img-top" alt="設計師 Bob">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Bob</h5>
+                        <p class="card-text text-muted">擅長：男士漸層剪髮、頭皮護理</p>
+                        <a href="https://instagram.com" target="_blank" class="btn btn-outline-morandi w-100">查看作品集</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 designer-card">
+                    <img src="images/kevin.jpg" class="card-img-top" alt="設計師 Kevin">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Kevin</h5>
+                        <p class="card-text text-muted">擅長：歐美挑染、極致護髮</p>
+                        <a href="https://instagram.com" target="_blank" class="btn btn-outline-morandi w-100">查看作品集</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">服務價目表</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <table class="table table-hover align-middle custom-table">
+                        <thead>
+                            <tr>
+                                <th scope="col" style="width: 20%;">服務分類</th>
+                                <th scope="col" style="width: 60%;">服務內容</th>
+                                <th scope="col" style="width: 20%;" class="text-end">價格 (NTD)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-bold">剪髮</td>
+                                <td class="text-muted">專業設計剪髮 (含精油洗髮與基礎造型)</td>
+                                <td class="text-end fw-bold">800 起</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">染髮</td>
+                                <td class="text-muted">莫蘭迪單色染 / 質感染髮 (含頭皮隔離)</td>
+                                <td class="text-end fw-bold">2,500 起</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">燙髮</td>
+                                <td class="text-muted">韓系氣墊燙 / 日系鬆軟燙 (含基礎護髮)</td>
+                                <td class="text-end fw-bold">3,500 起</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">護髮</td>
+                                <td class="text-muted">哥德式深層結構護髮 (三段式修護)</td>
+                                <td class="text-end fw-bold">1,500</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">頭皮保養</td>
+                                <td class="text-muted">深層角質淨化與舒壓去角質</td>
+                                <td class="text-end fw-bold">1,200</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-center text-muted mt-3 small">* 實際價格將依個人髮長與設計師溝通後確認為主。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="booking-card p-4 p-md-5 shadow-lg rounded">
+                    <h2 class="text-center mb-4 fw-bold">線上預約系統</h2>
+                    
+                    <form id="bookingForm" action="booking.php" method="POST">
+                        
+                        <div class="mb-3">
+                            <label for="customerName" class="form-label fw-bold">顧客姓名</label>
+                            <input type="text" class="form-control" id="customerName" name="customer_name" required placeholder="請輸入您的真實姓名">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">性別</label>
+                            <div class="d-flex gap-3 mt-1">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="customer_gender" id="genderFemale" value="女" required>
+                                    <label class="form-check-label" for="genderFemale">女士</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="customer_gender" id="genderMale" value="男" required>
+                                    <label class="form-check-label" for="genderMale">先生</label>
+                                </div>                        
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="customerPhone" class="form-label fw-bold">聯絡電話</label>
+                            <input type="tel" class="form-control" id="customerPhone" name="customer_phone" required 
+                                placeholder="請輸入手機號碼 (例如: 0912345678)" maxlength="10" 
+                                oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="bookingDate" class="form-label fw-bold">預約日期</label>
+                                <input type="date" class="form-control" id="bookingDate" name="booking_date" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="bookingTime" class="form-label fw-bold">預約時段</label>
+                                <select class="form-select" id="bookingTime" name="booking_time" required>
+                                    <option value="" selected disabled>請選擇時段</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                    <option value="18:00">18:00</option>
+                                    <option value="19:00">19:00</option>
+                                    <option value="20:00">20:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="serviceItem" class="form-label fw-bold">選擇服務項目</label>
+                                <select class="form-select" id="serviceItem" name="service_item" required>
+                                    <option value="" selected disabled>請選擇服務</option>
+                                    <option value="剪髮">專業剪髮 (NTD 800)</option>
+                                    <option value="染髮">質感染髮 (NTD 3,000)</option>
+                                    <option value="燙髮">韓系燙髮 (NTD 3,500)</option>
+                                    <option value="護髮">深層結構護髮 (NTD 1,500)</option>
+                                    <option value="頭皮保養">頭皮保養 (NTD 1,200)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="designer" class="form-label fw-bold">指定設計師</label>
+                                <select class="form-select" id="designer" name="designer_name" required>
+                                    <option value="" selected disabled>請選擇設計師</option>
+                                    <option value="Stuart">Stuart (韓系/日系)</option>
+                                    <option value="Bob">Bob (男士/頭皮)</option>
+                                    <option value="Kevin">Kevin (歐美/護髮)</option>
+                                    <option value="不指定">不指定 (由現場安排)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-morandi w-100 mt-3 fw-bold py-2">確認送出預約</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-white py-5 bg-dark">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3 text-morandi-light">Salon Logo</h5>
+                    <p class="text-light small mb-4">
+                        提供高質感、簡約現代的髮型設計服務。我們注重每一個微小細節，為每一位前來的顧客，量身打造最頂級的專屬時尚風格。
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <a href="https://instagram.com" target="_blank" class="btn btn-outline-light btn-sm rounded-circle me-2 px-2 py-1">
+                            <span class="small fw-bold">IG</span>
+                        </a>
+                        <span class="text-light small">追蹤我們的最新作品集</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3 text-morandi-light">聯絡與營業資訊</h5>
+                    <ul class="list-unstyled text-light small lh-lg">
+                        <li><strong> 聯絡電話：(04) 1235-6789</strong></li>
+                        <li><strong> 店面地址：台中市霧峰區南柳里柳豐路500號</strong></li>
+                        <li><strong> 營業時間：週一至週日 10:00 - 21:00</strong></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3 text-morandi-light">店面位置</h5>
+                    <div class="ratio ratio-16x9 rounded overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3643.536426905353!2d120.68428692512487!3d24.04740722846893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34693b1803ef42a1%3A0x58d518d63066dabd!2zNDEz6Ie65Lit5biC6Zyn5bOw5Y2A5Y2X5p-z6YeM5p-z6LGQ6LevNTAw6Jmf!5e0!3m2!1szh-TW!2stw!4v1779807551515!5m2!1szh-TW!2stw" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="text-center text-muted small">
+                <p class="mb-0 text-white">網頁系統開發專題小組</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
